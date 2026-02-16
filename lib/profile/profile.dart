@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/LoginScreen/LoginScreen.dart';
+import 'package:flutter_application_1/profile/SettingScreen.dart';
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
@@ -94,7 +94,7 @@ class ProfileScreen extends StatelessWidget {
                   Navigator.push(
                     context,
                     MaterialPageRoute(
-                      builder: (context) => const Loginscreen(),
+                      builder: (context) => const Settingscreen(),
                     ),
                   );
                 },
