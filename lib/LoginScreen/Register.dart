@@ -2,7 +2,7 @@ import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/LoginScreen/LoginScreen.dart';
 import 'package:flutter_application_1/Sessions.dart';
-import 'package:flutter_application_1/SplashScreen/SplashScreen.dart';
+// import 'package:flutter_application_1/SplashScreen/SplashScreen.dart';
 
 import '../NewsScreen/NewsScreen.dart';
 
@@ -143,7 +143,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                     onPressed: () {
                       Navigator.push(
                         (context),
-                        MaterialPageRoute(builder: (context) => Splashscreen()),
+                        MaterialPageRoute(builder: (context) => NewsScreen()),
                       );
                     },
                     child: const Text(

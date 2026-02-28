@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/NewsScreen/NewsScreen.dart';
+import 'package:flutter_application_1/LoginScreen/LoginScreen.dart';
+// import 'package:flutter_application_1/NewsScreen/NewsScreen.dart';
 
 class Onbordingscreen extends StatefulWidget {
   const Onbordingscreen({super.key});
@@ -65,7 +66,9 @@ class _OnbordingscreenState extends State<Onbordingscreen> {
                 } else {
                   Navigator.pushReplacement(
                     context,
-                    MaterialPageRoute(builder: (context) => const NewsScreen()),
+                    MaterialPageRoute(
+                      builder: (context) => const Loginscreen(),
+                    ),
                   );
                 }
                 setState(() {});

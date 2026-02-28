@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/LoginScreen/LoginScreen.dart';
-import 'package:flutter_application_1/NewsScreen/NewsScreen.dart';
-import 'package:flutter_application_1/Onbording/onbordingScreen.dart'
-    show Onbordingscreen;
+// import 'package:flutter_application_1/LoginScreen/LoginScreen.dart';
+// import 'package:flutter_application_1/NewsScreen/NewsScreen.dart';
+// import 'package:flutter_application_1/Onbording/onbordingScreen.dart'show Onbordingscreen;
 import 'package:flutter_application_1/SplashScreen/SplashScreen.dart';
 import 'package:flutter_application_1/profile/SettingScreen.dart';
 import 'package:flutter_application_1/profile/profile.dart';
@@ -37,47 +36,46 @@ class _SessionsState extends State<Sessions> {
             ),
             SizedBox(height: 20.0),
 
-            Screens(
-              screens: "Auth Screens",
-              onTap: () {
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(builder: (context) => const Loginscreen()),
-                );
-              },
-            ),
-            SizedBox(height: 20.0),
+            // Screens(
+            //   screens: "Auth Screens",
+            //   onTap: () {
+            //     Navigator.push(
+            //       context,
+            //       MaterialPageRoute(builder: (context) => const Loginscreen()),
+            //     );
+            //   },
+            // ),
+            // SizedBox(height: 20.0),
 
+            // Screens(
+            //   screens: "Splash Screen",
+            //   onTap: () {
+            //     Navigator.push(
+            //       context,
+            //       MaterialPageRoute(builder: (context) => const Splashscreen()),
+            //     );
+            //   },
+            // ),
+            // SizedBox(height: 20.0),
+
+            // Screens(
+            //   screens: "Onbording Screen",
+            //   onTap: () {
+            //     Navigator.push(
+            //       context,
+            //       MaterialPageRoute(
+            //         builder: (context) => const Onbordingscreen(),
+            //       ),
+            //     );
+            //   },
+            // ),
+            // SizedBox(height: 20.0),
             Screens(
-              screens: "Splash Screen",
+              screens: " News App",
               onTap: () {
                 Navigator.push(
                   context,
                   MaterialPageRoute(builder: (context) => const Splashscreen()),
-                );
-              },
-            ),
-            SizedBox(height: 20.0),
-
-            Screens(
-              screens: "Onbording Screen",
-              onTap: () {
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(
-                    builder: (context) => const Onbordingscreen(),
-                  ),
-                );
-              },
-            ),
-            SizedBox(height: 20.0),
-
-            Screens(
-              screens: "Home News App",
-              onTap: () {
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(builder: (context) => const NewsScreen()),
                 );
               },
             ),
@@ -102,6 +100,7 @@ class _SessionsState extends State<Sessions> {
   }
 }
 
+// ignore: must_be_immutable
 class Screens extends StatelessWidget {
   late String screens;
   void Function() onTap;

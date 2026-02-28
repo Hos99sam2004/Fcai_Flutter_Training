@@ -4,8 +4,9 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/NewsScreen/DetailsScreen.dart';
 import 'package:flutter_application_1/NewsScreen/title_section.dart';
-import 'package:flutter_application_1/Onbording/onbordingScreen.dart';
-import 'package:flutter_application_1/SplashScreen/SplashScreen.dart';
+// import 'package:flutter_application_1/Onbording/onbordingScreen.dart';
+import 'package:flutter_application_1/Sessions.dart';
+// import 'package:flutter_application_1/SplashScreen/SplashScreen.dart';
 import 'package:flutter_application_1/network/NewsItems.dart';
 import 'package:flutter_application_1/network/Service.dart';
 
@@ -314,7 +315,7 @@ class _HomescreenState extends State<Homescreen> {
             onPressed: () {
               Navigator.pushAndRemoveUntil(
                 context,
-                MaterialPageRoute(builder: (context) => Splashscreen()),
+                MaterialPageRoute(builder: (context) => Sessions()),
                 (route) => false,
               );
             },
@@ -329,10 +330,10 @@ class _HomescreenState extends State<Homescreen> {
             backgroundColor: Colors.grey.shade300,
             child: IconButton(
               onPressed: () {
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(builder: (context) => Onbordingscreen()),
-                );
+                // Navigator.push(
+                //   context,
+                //   MaterialPageRoute(builder: (context) => Splashscreen()),
+                // );
               },
               icon: Icon(Icons.search, size: 30),
             ),

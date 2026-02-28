@@ -34,7 +34,9 @@ class _SectionsnewsState extends State<Sectionsnews> {
         child: AppBar(
           elevation: 0,
           leading: IconButton(
-            onPressed: () {},
+            onPressed: () {
+              Navigator.pop(context);
+            },
             icon: Icon(Icons.arrow_back_ios, color: Colors.white),
           ),
           centerTitle: true,
@@ -86,7 +88,12 @@ class _SectionsnewsState extends State<Sectionsnews> {
                           ),
                         ],
                         color: const Color(0xFFEAC7B1),
-                        borderRadius: BorderRadius.circular(18),
+                        borderRadius: BorderRadius.only(
+                          // topLeft: Radius.circular(18),
+                          topRight: Radius.circular(18),
+                          // bottomLeft: Radius.circular(18),
+                          bottomRight: Radius.circular(18),
+                        ),
                       ),
                       child: Container(
                         child: Row(
@@ -167,7 +174,7 @@ class _SectionsnewsState extends State<Sectionsnews> {
                   );
                 },
 
-                itemCount: newsList.length >= 15 ? 15 : newsList.length,
+                itemCount: newsList.length >= 20 ? 20 : newsList.length,
               ),
             );
           } else if (asyncSnapshot.hasError) {
